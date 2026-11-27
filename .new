@@ -1,8 +1,0 @@
-cd desktop
-ls
-git clone https://github.com/rarepineapples/cx-ladders
-cd cx-ladders
-git init
-ls
-vim ladder.py
-exit
