@@ -1,0 +1,1 @@
+This repository contains Qiskit and Stim functions which return constant depth CX ladders alongside some tests. The algorithm was based upon this [paper](https://arxiv.org/abs/2509.13247v2). Examples of \(n = 6,7\) can be seen [here](images.pdf).
